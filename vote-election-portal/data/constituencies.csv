@@ -1,0 +1,65 @@
+id,year,state,district,constituency_name,total_electors,total_votes_polled,nota_votes,rejected_votes,round_number,result_status
+1,2026,Uttar Pradesh,Lucknow,Lucknow - 1,1470487,852969,9928,2732,3,Counting Ongoing
+2,2026,Uttar Pradesh,Lucknow,Lucknow - 2,1107419,857075,8605,7504,10,Result Declared
+3,2026,Uttar Pradesh,Kanpur,Kanpur - 1,1757492,1414052,18938,5418,11,Result Declared
+4,2026,Uttar Pradesh,Kanpur,Kanpur - 2,1718398,1279027,18717,10050,9,Counting Ongoing
+5,2026,Uttar Pradesh,Varanasi,Varanasi - 1,1342717,902173,4711,1422,1,Result Declared
+6,2026,Uttar Pradesh,Varanasi,Varanasi - 2,1000896,601895,4714,2887,5,Result Declared
+7,2026,Uttar Pradesh,Agra,Agra - 1,1356926,803987,11649,1383,3,Result Declared
+8,2026,Uttar Pradesh,Agra,Agra - 2,1187477,744484,5729,4384,5,Result Declared
+9,2026,Maharashtra,Mumbai,Mumbai - 1,1790957,1412059,19417,8345,6,Result Declared
+10,2026,Maharashtra,Mumbai,Mumbai - 2,1282662,826557,10469,7308,4,Result Declared
+11,2026,Maharashtra,Pune,Pune - 1,1252248,712395,7576,2829,6,Result Declared
+12,2026,Maharashtra,Pune,Pune - 2,897923,692275,8144,4884,4,Counting Ongoing
+13,2026,Maharashtra,Nagpur,Nagpur - 1,1670914,1328127,10355,3230,8,Result Declared
+14,2026,Maharashtra,Nagpur,Nagpur - 2,1734953,1400846,10432,10825,9,Counting Ongoing
+15,2026,Maharashtra,Nashik,Nashik - 1,1798160,1158894,12112,9307,11,Result Declared
+16,2026,Maharashtra,Nashik,Nashik - 2,843064,542718,4107,2352,9,Result Declared
+17,2026,Bihar,Patna,Patna - 1,1723082,1225045,16466,7352,9,Counting Ongoing
+18,2026,Bihar,Patna,Patna - 2,1418226,1153987,10178,4093,2,Counting Ongoing
+19,2026,Bihar,Gaya,Gaya - 1,1435770,1020766,10247,8146,7,Result Declared
+20,2026,Bihar,Gaya,Gaya - 2,1585339,1224745,17116,6065,8,Result Declared
+21,2026,Bihar,Bhagalpur,Bhagalpur - 1,1319536,828429,11836,6894,9,Result Declared
+22,2026,Bihar,Bhagalpur,Bhagalpur - 2,1106039,760286,4223,6471,8,Result Declared
+23,2026,Bihar,Muzaffarpur,Muzaffarpur - 1,1204832,984193,12106,6759,3,Result Declared
+24,2026,Bihar,Muzaffarpur,Muzaffarpur - 2,1114012,884441,2297,7221,5,Result Declared
+25,2026,West Bengal,Kolkata,Kolkata - 1,823005,669963,7072,2324,10,Counting Ongoing
+26,2026,West Bengal,Kolkata,Kolkata - 2,1645664,1036255,13797,8536,8,Counting Ongoing
+27,2026,West Bengal,Howrah,Howrah - 1,1275679,829412,11895,6028,9,Result Declared
+28,2026,West Bengal,Howrah,Howrah - 2,1652547,1296948,8133,3019,10,Result Declared
+29,2026,West Bengal,Darjeeling,Darjeeling - 1,1519425,879974,9909,4392,2,Result Declared
+30,2026,West Bengal,Darjeeling,Darjeeling - 2,1574683,1024511,3781,1577,9,Result Declared
+31,2026,West Bengal,Asansol,Asansol - 1,1168074,644366,8575,3928,7,Result Declared
+32,2026,West Bengal,Asansol,Asansol - 2,1116061,898694,10762,7079,5,Result Declared
+33,2026,Tamil Nadu,Chennai,Chennai - 1,1349414,770832,10265,5944,4,Result Declared
+34,2026,Tamil Nadu,Chennai,Chennai - 2,1420148,802620,6898,3044,8,Result Declared
+35,2026,Tamil Nadu,Coimbatore,Coimbatore - 1,1511332,988973,5217,8568,10,Counting Ongoing
+36,2026,Tamil Nadu,Coimbatore,Coimbatore - 2,1195019,707030,3076,5115,10,Counting Ongoing
+37,2026,Tamil Nadu,Madurai,Madurai - 1,1545957,1203358,15722,4290,3,Result Declared
+38,2026,Tamil Nadu,Madurai,Madurai - 2,850068,522263,5382,3449,2,Result Declared
+39,2026,Tamil Nadu,Salem,Salem - 1,1670720,1270362,10213,9220,11,Result Declared
+40,2026,Tamil Nadu,Salem,Salem - 2,1662287,995249,5791,1914,6,Result Declared
+41,2026,Karnataka,Bengaluru,Bengaluru - 1,1217368,772887,4345,7454,1,Counting Ongoing
+42,2026,Karnataka,Bengaluru,Bengaluru - 2,1400076,909497,11321,5424,10,Counting Ongoing
+43,2026,Karnataka,Mysuru,Mysuru - 1,1465905,1184766,6596,7849,10,Result Declared
+44,2026,Karnataka,Mysuru,Mysuru - 2,1702590,1095191,7867,8592,9,Result Declared
+45,2026,Karnataka,Hubballi,Hubballi - 1,1251860,733793,3990,3149,7,Result Declared
+46,2026,Karnataka,Hubballi,Hubballi - 2,1422565,911609,11639,5279,12,Result Declared
+47,2026,Karnataka,Belagavi,Belagavi - 1,1326195,1006903,14063,8916,12,Counting Ongoing
+48,2026,Karnataka,Belagavi,Belagavi - 2,1768894,1184171,6316,6289,4,Counting Ongoing
+49,2026,Gujarat,Ahmedabad,Ahmedabad - 1,983568,651937,8402,6131,1,Counting Ongoing
+50,2026,Gujarat,Ahmedabad,Ahmedabad - 2,947442,643230,9111,682,7,Result Declared
+51,2026,Gujarat,Surat,Surat - 1,917659,520014,4742,2885,10,Result Declared
+52,2026,Gujarat,Surat,Surat - 2,1734631,1133181,15077,10380,7,Result Declared
+53,2026,Gujarat,Vadodara,Vadodara - 1,1537449,1207662,6257,1688,8,Result Declared
+54,2026,Gujarat,Vadodara,Vadodara - 2,1644917,1110346,3052,5234,7,Result Declared
+55,2026,Gujarat,Rajkot,Rajkot - 1,1137237,863604,6000,5011,6,Result Declared
+56,2026,Gujarat,Rajkot,Rajkot - 2,1368471,1118570,16156,6393,2,Counting Ongoing
+57,2026,Rajasthan,Jaipur,Jaipur - 1,1064679,819917,4489,3748,6,Counting Ongoing
+58,2026,Rajasthan,Jaipur,Jaipur - 2,1017221,720700,8489,5343,7,Counting Ongoing
+59,2026,Rajasthan,Jodhpur,Jodhpur - 1,1609676,1154180,14282,8561,2,Result Declared
+60,2026,Rajasthan,Jodhpur,Jodhpur - 2,1307753,995618,6665,9456,12,Result Declared
+61,2026,Rajasthan,Udaipur,Udaipur - 1,828223,668633,5349,4931,8,Counting Ongoing
+62,2026,Rajasthan,Udaipur,Udaipur - 2,1523975,1044114,6770,1274,2,Result Declared
+63,2026,Rajasthan,Kota,Kota - 1,1725994,1041253,10098,4685,12,Result Declared
+64,2026,Rajasthan,Kota,Kota - 2,1402727,916824,4047,6160,12,Counting Ongoing

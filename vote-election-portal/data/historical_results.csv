@@ -1,0 +1,65 @@
+constituency_id,state,district,constituency_name,total_electors,total_votes_polled,nota_votes,rejected_votes,round_number,result_status,candidate_id,candidate_name,party,votes,age,education,assets_lakhs,liabilities_lakhs,criminal_cases,rank,winning_pct,lead_margin
+85,Bihar,Bhagalpur,Bhagalpur - 1,1522312,874424,2060,1265,10,Counting Ongoing,340,Neha Pillai,Rashtriya Ekta Front,269200,63,Law Graduate,572.2,64.7,0,1,30.9,13442
+86,Bihar,Bhagalpur,Bhagalpur - 2,1305139,740321,10992,5008,5,Result Declared,344,Rohan Mehta,Janata Pragati Dal,211596,34,Doctorate,139.0,14.4,1,1,29.21,28248
+83,Bihar,Gaya,Gaya - 1,1769857,1023900,12424,8264,9,Counting Ongoing,332,Sunita Rao,Independent,304830,45,Law Graduate,407.6,105.3,0,1,30.39,44726
+84,Bihar,Gaya,Gaya - 2,1021659,813880,5935,4362,9,Counting Ongoing,334,Kavya Joshi,Janata Pragati Dal,292889,51,Doctorate,489.8,124.5,0,1,36.45,45118
+87,Bihar,Muzaffarpur,Muzaffarpur - 1,1599977,1274235,18234,11590,11,Result Declared,347,Kavya Rao,Janata Pragati Dal,374827,54,Diploma Holder,850.3,335.6,0,1,30.12,36478
+88,Bihar,Muzaffarpur,Muzaffarpur - 2,860831,474552,2636,3725,3,Result Declared,349,Vihaan Menon,Janata Pragati Dal,143009,40,Law Graduate,367.0,2.1,0,1,30.55,21134
+81,Bihar,Patna,Patna - 1,885916,600530,2102,4842,8,Result Declared,321,Anjali Joshi,Rashtriya Ekta Front,194355,42,Post Graduate,544.7,32.9,0,1,32.74,45326
+82,Bihar,Patna,Patna - 2,1549003,866476,8167,4896,10,Result Declared,325,Manoj Desai,Janata Pragati Dal,312969,40,Law Graduate,157.5,37.5,0,1,36.67,109686
+113,Gujarat,Ahmedabad,Ahmedabad - 1,1710434,1018127,12726,4109,11,Result Declared,451,Geeta Iyer,Independent,283479,41,Graduate,389.3,14.9,2,1,28.31,9517
+114,Gujarat,Ahmedabad,Ahmedabad - 2,962816,551466,7781,2486,4,Result Declared,455,Karthik Pillai,Loktantrik Morcha,171296,58,Diploma Holder,231.2,8.3,0,1,31.65,18122
+119,Gujarat,Rajkot,Rajkot - 1,1658835,1085910,9570,5948,9,Result Declared,475,Gopal Singh,Loktantrik Morcha,339810,69,Doctorate,883.4,294.0,0,1,31.75,57768
+120,Gujarat,Rajkot,Rajkot - 2,1632831,1210380,15380,4106,1,Counting Ongoing,479,Suresh Desai,Independent,345123,48,Diploma Holder,243.9,53.2,0,1,28.98,50716
+115,Gujarat,Surat,Surat - 1,942921,606155,4909,651,8,Counting Ongoing,460,Aditi Kulkarni,Independent,183921,67,Doctorate,273.1,68.0,0,1,30.62,32633
+116,Gujarat,Surat,Surat - 2,820337,484885,7082,581,2,Result Declared,464,Anjali Gupta,Janata Pragati Dal,135087,30,Graduate,448.6,138.3,0,1,28.31,6893
+117,Gujarat,Vadodara,Vadodara - 1,1018572,690248,7495,2629,6,Result Declared,467,Manoj Agarwal,Janata Pragati Dal,239131,49,Law Graduate,75.8,10.8,0,1,35.16,37304
+118,Gujarat,Vadodara,Vadodara - 2,1593454,1025827,13944,7794,1,Result Declared,471,Anjali Sharma,Janata Pragati Dal,278076,68,Diploma Holder,372.5,27.6,0,1,27.69,34432
+111,Karnataka,Belagavi,Belagavi - 1,1367036,763888,4976,6679,3,Result Declared,444,Ramesh Nair,Bharat Nirman Party,210906,58,12th Pass,184.2,36.8,3,1,28.04,27070
+112,Karnataka,Belagavi,Belagavi - 2,1690649,1217733,10888,4677,8,Result Declared,446,Devika Sharma,Independent,356493,54,12th Pass,346.5,94.2,0,1,29.65,8249
+105,Karnataka,Bengaluru,Bengaluru - 1,1734069,1221673,3331,4061,3,Result Declared,418,Sneha Patel,Independent,386395,71,Post Graduate,877.8,209.5,0,1,31.82,24329
+106,Karnataka,Bengaluru,Bengaluru - 2,1720390,1310325,11194,2696,8,Result Declared,423,Ishaan Mehta,Loktantrik Morcha,395348,66,Diploma Holder,400.0,30.2,0,1,30.5,41201
+109,Karnataka,Hubballi,Hubballi - 1,1435818,1163049,9201,5391,1,Result Declared,435,Aditi Joshi,Loktantrik Morcha,343439,32,Doctorate,609.3,242.3,0,1,29.9,39333
+110,Karnataka,Hubballi,Hubballi - 2,1506423,1133090,7303,6788,3,Result Declared,440,Rajesh Gupta,Rashtriya Ekta Front,317195,64,Graduate,70.4,22.5,0,1,28.35,12522
+107,Karnataka,Mysuru,Mysuru - 1,1521175,1166980,8536,2286,7,Result Declared,426,Devika Chauhan,Rashtriya Ekta Front,371135,36,Law Graduate,130.7,12.0,1,1,32.1,70788
+108,Karnataka,Mysuru,Mysuru - 2,1770836,1260952,3966,4246,6,Result Declared,429,Vihaan Agarwal,Samyukta Vikas Sangh,355320,60,Diploma Holder,669.6,164.8,0,1,28.36,39985
+73,Maharashtra,Mumbai,Mumbai - 1,1610143,1222886,14090,7238,4,Result Declared,292,Neha Chauhan,Rashtriya Ekta Front,360306,32,Diploma Holder,548.1,95.4,3,1,29.99,37153
+74,Maharashtra,Mumbai,Mumbai - 2,1048273,659104,8609,6152,7,Counting Ongoing,293,Aditi Patel,Rashtriya Ekta Front,202623,56,Doctorate,312.1,15.1,0,1,31.45,18081
+77,Maharashtra,Nagpur,Nagpur - 1,904998,558312,2866,3239,12,Result Declared,307,Nitin Gupta,Janata Pragati Dal,153054,29,Diploma Holder,464.5,61.6,0,1,27.72,9254
+78,Maharashtra,Nagpur,Nagpur - 2,862448,479449,4615,4437,2,Counting Ongoing,311,Priya Patel,Janata Pragati Dal,169965,28,Law Graduate,902.3,141.3,3,1,36.13,45783
+79,Maharashtra,Nashik,Nashik - 1,1470718,1033471,14651,2341,12,Result Declared,313,Sneha Reddy,Independent,303708,28,12th Pass,378.9,111.0,3,1,29.88,38089
+80,Maharashtra,Nashik,Nashik - 2,1731063,1127568,12984,6679,2,Result Declared,317,Kavya Desai,Loktantrik Morcha,328180,72,Diploma Holder,691.5,201.9,0,1,29.62,35348
+75,Maharashtra,Pune,Pune - 1,982313,548515,3980,2780,12,Result Declared,298,Gopal Iyer,Rashtriya Ekta Front,189940,29,12th Pass,203.9,52.7,1,1,35.06,62159
+76,Maharashtra,Pune,Pune - 2,1752426,1052385,5933,9419,1,Result Declared,301,Divya Choudhary,Rashtriya Ekta Front,322725,43,Law Graduate,944.5,205.4,0,1,31.12,69208
+121,Rajasthan,Jaipur,Jaipur - 1,1098301,780733,6814,7761,5,Result Declared,481,Aditi Verma,Independent,213498,57,Post Graduate,165.2,17.5,2,1,27.87,3694
+122,Rajasthan,Jaipur,Jaipur - 2,1709986,996145,11968,7699,10,Counting Ongoing,486,Rajesh Nair,Independent,278917,36,Post Graduate,96.8,22.1,0,1,28.56,3965
+123,Rajasthan,Jodhpur,Jodhpur - 1,1571403,1086698,5596,3690,7,Result Declared,491,Ishaan Reddy,Bharat Nirman Party,289155,31,Graduate,902.5,334.5,1,1,26.84,1382
+124,Rajasthan,Jodhpur,Jodhpur - 2,823853,526941,6123,1531,9,Result Declared,494,Manoj Joshi,Loktantrik Morcha,163198,70,Law Graduate,355.0,15.3,0,1,31.43,32471
+127,Rajasthan,Kota,Kota - 1,1601677,1299889,18238,12416,4,Counting Ongoing,505,Sunita Verma,Janata Pragati Dal,371105,66,Law Graduate,786.6,226.6,0,1,29.24,25260
+128,Rajasthan,Kota,Kota - 2,1105323,739106,9975,5885,5,Result Declared,510,Ishaan Joshi,Independent,208837,48,Law Graduate,623.2,177.4,0,1,28.87,18452
+125,Rajasthan,Udaipur,Udaipur - 1,1767070,1224477,7758,5559,3,Result Declared,500,Manoj Singh,Samyukta Vikas Sangh,317698,36,Post Graduate,660.3,237.3,2,1,26.23,1970
+126,Rajasthan,Udaipur,Udaipur - 2,1250955,1024325,15042,2362,10,Counting Ongoing,501,Ramesh Joshi,Rashtriya Ekta Front,358868,37,Graduate,119.3,8.8,1,1,35.64,101609
+97,Tamil Nadu,Chennai,Chennai - 1,1635540,1252303,7187,8741,7,Result Declared,385,Sunita Saxena,Independent,332386,62,Law Graduate,581.1,180.4,3,1,26.88,22770
+98,Tamil Nadu,Chennai,Chennai - 2,1773737,1130065,3007,10612,10,Counting Ongoing,390,Manoj Rao,Samyukta Vikas Sangh,321813,49,Post Graduate,293.0,111.4,0,1,28.82,28075
+99,Tamil Nadu,Coimbatore,Coimbatore - 1,1755604,1210584,14546,6814,9,Result Declared,395,Suresh Iyer,Independent,361544,71,Graduate,42.1,12.1,0,1,30.4,1488
+100,Tamil Nadu,Coimbatore,Coimbatore - 2,1224094,816368,1811,5763,9,Result Declared,400,Divya Pillai,Rashtriya Ekta Front,242078,28,Diploma Holder,833.5,47.1,0,1,29.93,26284
+101,Tamil Nadu,Madurai,Madurai - 1,1400538,995918,8946,9483,5,Result Declared,402,Kavya Saxena,Samyukta Vikas Sangh,316444,59,Post Graduate,352.1,94.5,0,1,32.37,71942
+102,Tamil Nadu,Madurai,Madurai - 2,976831,538531,2800,1612,12,Result Declared,406,Sneha Iyer,Independent,167788,32,12th Pass,810.1,204.7,1,1,31.41,27209
+103,Tamil Nadu,Salem,Salem - 1,1568844,1225948,4585,6755,2,Result Declared,409,Lakshmi Nair,Independent,396111,58,Post Graduate,57.6,17.5,0,1,32.61,95987
+104,Tamil Nadu,Salem,Salem - 2,1183041,838389,11466,1425,5,Result Declared,413,Arjun Iyer,Janata Pragati Dal,283543,60,Law Graduate,281.2,16.9,0,1,34.35,47902
+71,Uttar Pradesh,Agra,Agra - 1,1442039,1030170,6202,7906,12,Result Declared,281,Rohan Pillai,Loktantrik Morcha,282426,36,Law Graduate,746.4,80.2,2,1,27.8,18138
+72,Uttar Pradesh,Agra,Agra - 2,802693,451025,5961,1443,8,Result Declared,286,Pooja Verma,Rashtriya Ekta Front,133073,53,12th Pass,835.6,289.5,1,1,30.0,6241
+67,Uttar Pradesh,Kanpur,Kanpur - 1,1217035,740948,5620,2153,5,Result Declared,266,Suresh Singh,Independent,213960,72,Graduate,840.4,101.5,1,1,29.18,11954
+68,Uttar Pradesh,Kanpur,Kanpur - 2,1250081,908785,10131,917,8,Result Declared,269,Priya Bhatt,Janata Pragati Dal,251525,32,Graduate,376.3,110.0,0,1,28.02,5757
+65,Uttar Pradesh,Lucknow,Lucknow - 1,1184682,824955,9765,6467,8,Result Declared,259,Vihaan Saxena,Independent,251656,50,Diploma Holder,281.4,60.6,0,1,31.12,50835
+66,Uttar Pradesh,Lucknow,Lucknow - 2,1512296,1164617,4382,9026,7,Counting Ongoing,264,Ramesh Kulkarni,Janata Pragati Dal,316653,68,Law Graduate,668.5,227.3,1,1,27.51,28808
+69,Uttar Pradesh,Varanasi,Varanasi - 1,1701736,1035771,14144,2340,2,Result Declared,276,Pooja Sharma,Janata Pragati Dal,335418,51,Post Graduate,142.7,49.1,0,1,32.91,64046
+70,Uttar Pradesh,Varanasi,Varanasi - 2,1183162,825274,3504,4323,2,Result Declared,277,Sunita Desai,Independent,247646,55,Law Graduate,394.1,101.0,0,1,30.3,30001
+95,West Bengal,Asansol,Asansol - 1,1323059,729231,8437,4360,7,Counting Ongoing,378,Meera Mehta,Samyukta Vikas Sangh,199465,56,Graduate,148.5,35.8,2,1,27.84,6181
+96,West Bengal,Asansol,Asansol - 2,1505034,881681,9905,8619,3,Result Declared,384,Manoj Menon,Independent,231435,42,Law Graduate,621.8,96.7,0,1,26.81,4535
+93,West Bengal,Darjeeling,Darjeeling - 1,1693251,1157972,4805,8989,6,Result Declared,372,Manoj Kulkarni,Bharat Nirman Party,311243,49,Post Graduate,787.5,257.2,1,1,27.2,14632
+94,West Bengal,Darjeeling,Darjeeling - 2,1148098,805093,8096,4233,11,Result Declared,375,Kavya Kulkarni,Samyukta Vikas Sangh,233756,40,Law Graduate,334.3,101.2,0,1,29.49,21592
+91,West Bengal,Howrah,Howrah - 1,1286830,725156,9116,6430,5,Result Declared,363,Suresh Patel,Independent,228119,35,Graduate,667.4,15.7,2,1,32.15,44114
+92,West Bengal,Howrah,Howrah - 2,1176018,840931,11111,7500,12,Counting Ongoing,368,Sanjay Agarwal,Janata Pragati Dal,296797,31,12th Pass,618.4,38.8,1,1,36.09,106103
+89,West Bengal,Kolkata,Kolkata - 1,1254730,990926,14805,4047,8,Result Declared,356,Geeta Nair,Janata Pragati Dal,285282,41,Law Graduate,657.7,2.4,0,1,29.35,25955
+90,West Bengal,Kolkata,Kolkata - 2,905885,660272,3637,4259,3,Result Declared,357,Kavya Pillai,Janata Pragati Dal,180602,54,Post Graduate,169.1,37.1,2,1,27.68,18045

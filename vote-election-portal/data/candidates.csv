@@ -1,0 +1,257 @@
+candidate_name,party,age,education,assets_lakhs,liabilities_lakhs,criminal_cases,votes
+Vihaan Singh,Independent,61,Post Graduate,599.0,119.4,0,228202
+Priya Mehta,Loktantrik Morcha,56,Law Graduate,470.8,5.4,0,223307
+Neha Reddy,Janata Pragati Dal,57,12th Pass,622.4,38.3,2,217876
+Ajay Gupta,Bharat Nirman Party,38,Post Graduate,532.3,117.6,0,140882
+Gopal Choudhary,Independent,45,12th Pass,283.0,33.8,0,222691
+Rajesh Kulkarni,Samyukta Vikas Sangh,48,Graduate,932.1,89.0,0,213846
+Amitabh Desai,Janata Pragati Dal,30,Post Graduate,712.6,201.0,1,160586
+Amitabh Nair,Rashtriya Ekta Front,56,Diploma Holder,470.4,62.6,1,152469
+Ishaan Gupta,Loktantrik Morcha,44,Law Graduate,568.5,182.8,0,300179
+Aarav Desai,Samyukta Vikas Sangh,56,Law Graduate,572.2,66.7,0,268131
+Kavya Joshi,Rashtriya Ekta Front,70,12th Pass,166.1,11.5,0,248030
+Arjun Nair,Independent,45,Graduate,86.4,5.7,0,186108
+Sunita Joshi,Samyukta Vikas Sangh,64,12th Pass,729.7,51.1,0,332604
+Rohan Saxena,Loktantrik Morcha,55,Law Graduate,777.2,301.3,0,305338
+Aarav Iyer,Rashtriya Ekta Front,42,Law Graduate,797.4,183.5,2,282638
+Suresh Rao,Independent,48,Law Graduate,117.3,7.5,0,282309
+Rajesh Rao,Janata Pragati Dal,68,Law Graduate,845.3,165.0,0,335217
+Nitin Iyer,Bharat Nirman Party,43,Law Graduate,656.5,75.5,0,215666
+Ishaan Desai,Loktantrik Morcha,34,Law Graduate,674.6,27.1,0,212315
+Ishaan Bhatt,Independent,44,Post Graduate,599.6,95.3,0,203119
+Lakshmi Mehta,Bharat Nirman Party,68,Doctorate,662.0,121.0,0,315747
+Aditi Gupta,Independent,52,Diploma Holder,353.8,41.9,0,237707
+Arjun Bhatt,Janata Pragati Dal,65,Graduate,235.9,60.2,0,163658
+Shalini Kulkarni,Samyukta Vikas Sangh,46,Law Graduate,528.3,15.6,2,158348
+Vikram Menon,Bharat Nirman Party,61,Post Graduate,415.7,124.0,0,334726
+Aditi Menon,Independent,72,Graduate,198.1,58.5,0,318322
+Ishaan Mehta,Loktantrik Morcha,42,Doctorate,663.4,81.3,0,298975
+Geeta Kulkarni,Janata Pragati Dal,45,Post Graduate,253.8,12.2,0,250459
+Karthik Nair,Samyukta Vikas Sangh,68,Doctorate,115.4,0.6,0,398750
+Vikram Kulkarni,Loktantrik Morcha,49,Graduate,917.9,92.7,1,263008
+Aditi Iyer,Independent,53,Doctorate,88.9,22.4,0,244082
+Priya Saxena,Janata Pragati Dal,47,12th Pass,944.3,44.7,1,233876
+Rohan Sharma,Samyukta Vikas Sangh,49,Post Graduate,548.0,166.0,0,193121
+Sneha Singh,Independent,35,Post Graduate,171.1,31.4,0,160507
+Amitabh Chauhan,Bharat Nirman Party,55,Diploma Holder,325.0,52.1,0,153749
+Anjali Menon,Rashtriya Ekta Front,61,Doctorate,847.0,45.5,0,130027
+Gopal Mehta,Independent,72,12th Pass,614.0,231.0,0,209150
+Amitabh Iyer,Loktantrik Morcha,61,Doctorate,511.2,74.0,2,161460
+Suresh Menon,Rashtriya Ekta Front,58,Diploma Holder,765.9,252.9,1,138160
+Arjun Gupta,Janata Pragati Dal,36,Doctorate,162.5,48.6,0,124667
+Amitabh Gupta,Independent,37,12th Pass,262.5,98.1,0,271222
+Suresh Mehta,Samyukta Vikas Sangh,37,Graduate,326.8,49.7,1,203263
+Rohan Pillai,Loktantrik Morcha,38,Graduate,689.9,134.8,2,202137
+Divya Rao,Janata Pragati Dal,44,Doctorate,918.9,235.9,0,175971
+Gopal Patel,Rashtriya Ekta Front,34,12th Pass,507.7,48.9,0,318816
+Aarav Sharma,Bharat Nirman Party,62,Diploma Holder,402.5,2.7,0,289841
+Sanjay Mehta,Janata Pragati Dal,29,Diploma Holder,776.2,209.3,1,253514
+Vihaan Agarwal,Independent,68,Law Graduate,888.5,324.4,0,233850
+Vihaan Desai,Janata Pragati Dal,50,Law Graduate,79.3,31.5,2,143190
+Vihaan Kulkarni,Loktantrik Morcha,36,Diploma Holder,406.3,91.6,0,136284
+Ramesh Sharma,Samyukta Vikas Sangh,53,Post Graduate,779.3,232.5,0,118177
+Suresh Patel,Independent,36,Law Graduate,929.8,240.2,0,114736
+Aarav Gupta,Loktantrik Morcha,41,12th Pass,113.8,1.5,0,342892
+Neha Sharma,Janata Pragati Dal,29,Post Graduate,450.6,129.6,0,328073
+Rajesh Gupta,Independent,43,Doctorate,341.9,37.7,2,241402
+Ramesh Reddy,Rashtriya Ekta Front,30,Law Graduate,409.9,125.6,2,195357
+Lakshmi Patel,Bharat Nirman Party,68,Law Graduate,417.3,82.7,3,371645
+Divya Chauhan,Janata Pragati Dal,61,Post Graduate,667.6,109.0,0,314952
+Shalini Nair,Independent,70,Diploma Holder,225.6,27.1,0,287607
+Rohan Menon,Samyukta Vikas Sangh,58,Graduate,809.9,97.4,0,225513
+Ramesh Menon,Samyukta Vikas Sangh,41,Doctorate,214.3,77.8,0,321944
+Gopal Sharma,Janata Pragati Dal,41,Graduate,914.7,42.9,3,294970
+Vihaan Joshi,Independent,52,Law Graduate,582.6,9.2,0,275800
+Vikram Gupta,Bharat Nirman Party,72,Diploma Holder,674.5,107.0,0,210417
+Rajesh Pillai,Loktantrik Morcha,37,Post Graduate,59.1,22.6,0,321699
+Nitin Bhatt,Janata Pragati Dal,40,Graduate,279.5,33.4,2,243819
+Geeta Singh,Rashtriya Ekta Front,72,Law Graduate,474.8,91.1,0,221028
+Gopal Joshi,Independent,46,12th Pass,553.3,120.2,2,197378
+Sunita Mehta,Bharat Nirman Party,48,Post Graduate,620.7,225.4,0,326857
+Aarav Menon,Independent,38,Doctorate,627.2,220.9,0,309989
+Lakshmi Gupta,Loktantrik Morcha,62,Law Graduate,692.5,259.5,2,304069
+Vihaan Reddy,Rashtriya Ekta Front,54,Post Graduate,687.1,27.6,1,230651
+Vikram Singh,Independent,35,Graduate,813.1,147.0,2,208360
+Arjun Reddy,Samyukta Vikas Sangh,40,Graduate,240.2,47.5,0,207129
+Karthik Mehta,Rashtriya Ekta Front,38,Law Graduate,679.9,190.4,0,197090
+Anjali Iyer,Loktantrik Morcha,71,Post Graduate,641.1,182.0,0,148509
+Divya Iyer,Bharat Nirman Party,56,Doctorate,652.5,89.9,1,265148
+Geeta Gupta,Independent,50,Diploma Holder,852.3,288.4,0,257045
+Sunita Menon,Loktantrik Morcha,68,Diploma Holder,189.2,73.1,0,237622
+Gopal Verma,Janata Pragati Dal,35,Diploma Holder,162.3,10.7,0,132937
+Priya Rao,Independent,58,Diploma Holder,445.0,107.9,0,220526
+Devika Nair,Loktantrik Morcha,40,Diploma Holder,493.5,98.7,0,188011
+Meera Agarwal,Bharat Nirman Party,48,Graduate,385.4,95.0,1,183939
+Nitin Agarwal,Samyukta Vikas Sangh,35,Graduate,926.8,146.0,1,134178
+Geeta Sharma,Bharat Nirman Party,66,Doctorate,266.9,70.0,3,279195
+Neha Chauhan,Independent,37,Law Graduate,245.2,56.2,0,220319
+Kavya Sharma,Janata Pragati Dal,56,Post Graduate,409.5,67.6,0,200982
+Arjun Verma,Samyukta Vikas Sangh,65,Doctorate,178.6,44.9,0,194195
+Vihaan Saxena,Loktantrik Morcha,44,Law Graduate,216.1,49.5,0,347333
+Ajay Chauhan,Rashtriya Ekta Front,47,Doctorate,87.9,2.1,0,344071
+Aarav Bhatt,Independent,68,Diploma Holder,289.4,110.7,0,294754
+Kavya Rao,Janata Pragati Dal,66,Graduate,310.7,89.3,0,184163
+Vikram Agarwal,Loktantrik Morcha,69,Law Graduate,457.6,98.2,1,301362
+Nitin Desai,Independent,43,Graduate,776.5,290.0,0,271704
+Ishaan Chauhan,Janata Pragati Dal,60,Doctorate,919.0,79.1,0,266864
+Kavya Patel,Samyukta Vikas Sangh,59,Diploma Holder,454.1,159.7,0,238802
+Nitin Nair,Bharat Nirman Party,43,Graduate,927.9,300.9,2,374786
+Kavya Gupta,Independent,70,12th Pass,348.9,78.1,1,344566
+Aarav Patel,Samyukta Vikas Sangh,49,Doctorate,766.1,264.8,1,337619
+Ajay Reddy,Janata Pragati Dal,52,12th Pass,818.5,72.8,1,327326
+Pooja Menon,Rashtriya Ekta Front,71,Law Graduate,894.4,263.7,0,236694
+Pooja Reddy,Janata Pragati Dal,52,Diploma Holder,196.8,3.5,0,204840
+Aditi Agarwal,Samyukta Vikas Sangh,55,Post Graduate,697.5,87.5,0,193781
+Meera Sharma,Independent,35,Post Graduate,186.1,71.7,0,173465
+Neha Desai,Samyukta Vikas Sangh,52,Diploma Holder,899.8,7.0,2,348077
+Meera Menon,Loktantrik Morcha,33,Graduate,160.3,24.6,0,345066
+Lakshmi Chauhan,Independent,58,12th Pass,896.7,107.1,0,344284
+Kavya Iyer,Janata Pragati Dal,54,Doctorate,327.7,61.1,0,277115
+Sneha Chauhan,Samyukta Vikas Sangh,48,Graduate,442.9,59.8,1,413089
+Sneha Desai,Bharat Nirman Party,44,12th Pass,457.4,137.0,0,397300
+Manoj Sharma,Independent,33,Law Graduate,418.6,145.1,0,328704
+Rohan Kulkarni,Janata Pragati Dal,36,Diploma Holder,516.7,187.4,0,240496
+Geeta Mehta,Bharat Nirman Party,71,Diploma Holder,769.1,245.0,0,424324
+Karthik Reddy,Independent,65,12th Pass,883.9,203.6,2,279147
+Anjali Joshi,Janata Pragati Dal,51,Graduate,583.5,224.9,0,222897
+Rajesh Chauhan,Rashtriya Ekta Front,40,12th Pass,570.7,189.6,0,211107
+Anjali Desai,Janata Pragati Dal,65,Post Graduate,319.7,31.4,2,138409
+Sneha Kulkarni,Samyukta Vikas Sangh,43,Doctorate,550.0,147.0,0,136021
+Vikram Rao,Bharat Nirman Party,39,Doctorate,217.3,69.3,0,131520
+Ramesh Choudhary,Independent,69,Post Graduate,592.8,218.1,1,130803
+Sanjay Sharma,Loktantrik Morcha,47,Post Graduate,215.5,67.7,0,199616
+Meera Kulkarni,Independent,56,Doctorate,648.3,132.6,1,182821
+Manoj Chauhan,Bharat Nirman Party,71,Law Graduate,859.6,211.6,0,179376
+Ajay Patel,Samyukta Vikas Sangh,70,12th Pass,283.9,75.4,0,140177
+Sanjay Agarwal,Bharat Nirman Party,48,Doctorate,589.8,169.7,0,197419
+Amitabh Reddy,Janata Pragati Dal,55,Graduate,183.6,70.4,0,179010
+Vihaan Menon,Independent,43,12th Pass,444.5,142.5,0,157415
+Rajesh Bhatt,Samyukta Vikas Sangh,53,Graduate,157.2,43.2,2,145403
+Lakshmi Reddy,Samyukta Vikas Sangh,61,12th Pass,233.7,84.3,0,239016
+Lakshmi Bhatt,Independent,45,12th Pass,879.5,240.8,0,226329
+Sanjay Bhatt,Loktantrik Morcha,31,Law Graduate,28.8,2.0,0,212715
+Sanjay Saxena,Janata Pragati Dal,70,12th Pass,186.8,63.5,0,133620
+Ajay Iyer,Loktantrik Morcha,60,Law Graduate,926.1,19.9,0,190840
+Devika Menon,Janata Pragati Dal,52,Doctorate,192.7,45.2,0,186799
+Neha Iyer,Independent,49,Diploma Holder,735.2,280.8,0,174118
+Sunita Rao,Rashtriya Ekta Front,29,Law Graduate,274.2,108.9,0,156406
+Karthik Joshi,Independent,59,Graduate,78.8,13.7,0,326337
+Shalini Gupta,Janata Pragati Dal,64,Diploma Holder,177.7,27.1,0,298246
+Sneha Reddy,Samyukta Vikas Sangh,36,12th Pass,194.3,34.9,0,265539
+Ishaan Agarwal,Loktantrik Morcha,66,Post Graduate,823.3,4.1,0,241215
+Meera Mehta,Independent,72,Law Graduate,476.6,109.8,0,324774
+Gopal Saxena,Rashtriya Ekta Front,40,Diploma Holder,947.5,68.2,1,243347
+Karthik Rao,Janata Pragati Dal,66,Law Graduate,206.8,26.0,3,233827
+Amitabh Rao,Samyukta Vikas Sangh,56,Post Graduate,420.5,138.5,0,177549
+Aditi Patel,Loktantrik Morcha,51,Law Graduate,151.5,23.5,0,308862
+Vikram Choudhary,Bharat Nirman Party,68,Post Graduate,575.2,140.6,0,290370
+Devika Pillai,Independent,57,Diploma Holder,180.5,48.6,1,221302
+Gopal Agarwal,Rashtriya Ekta Front,65,12th Pass,645.1,80.8,0,205936
+Suresh Kulkarni,Independent,59,Graduate,96.9,1.2,1,256655
+Sanjay Choudhary,Samyukta Vikas Sangh,35,Diploma Holder,126.2,39.1,1,240389
+Priya Singh,Rashtriya Ekta Front,52,Diploma Holder,490.1,97.0,0,232527
+Karthik Verma,Janata Pragati Dal,45,Graduate,520.0,35.0,0,177046
+Ajay Desai,Bharat Nirman Party,34,12th Pass,111.7,9.9,0,194920
+Geeta Saxena,Independent,42,Doctorate,367.9,68.1,0,176792
+Manoj Pillai,Samyukta Vikas Sangh,38,Law Graduate,589.8,132.9,0,163905
+Ishaan Kulkarni,Loktantrik Morcha,66,Doctorate,561.5,120.0,2,122736
+Aditi Sharma,Loktantrik Morcha,49,Law Graduate,121.7,38.9,2,298251
+Aditi Kulkarni,Bharat Nirman Party,72,Doctorate,316.6,38.0,1,258180
+Ramesh Gupta,Independent,61,Graduate,533.3,70.6,0,254263
+Divya Patel,Rashtriya Ekta Front,39,Law Graduate,631.3,99.9,0,225376
+Neha Nair,Bharat Nirman Party,43,12th Pass,156.2,12.3,0,236402
+Meera Nair,Janata Pragati Dal,56,12th Pass,456.1,115.2,1,186375
+Anjali Saxena,Loktantrik Morcha,69,Law Graduate,937.5,121.2,3,186308
+Sunita Iyer,Independent,39,Law Graduate,479.5,144.7,1,145538
+Anjali Choudhary,Bharat Nirman Party,61,Diploma Holder,167.6,25.0,0,234227
+Manoj Agarwal,Loktantrik Morcha,31,Law Graduate,622.0,16.4,0,215504
+Aditi Rao,Rashtriya Ekta Front,33,Diploma Holder,620.9,9.7,0,176679
+Divya Singh,Independent,48,Diploma Holder,462.3,27.9,0,166268
+Sanjay Chauhan,Loktantrik Morcha,69,Post Graduate,776.3,208.1,1,278405
+Neha Choudhary,Bharat Nirman Party,30,Law Graduate,333.2,102.1,0,259528
+Pooja Pillai,Rashtriya Ekta Front,29,Post Graduate,307.2,116.9,0,240312
+Sunita Bhatt,Independent,40,Graduate,950.0,58.9,0,196943
+Arjun Menon,Bharat Nirman Party,43,Post Graduate,918.0,288.0,2,215911
+Priya Joshi,Independent,31,Law Graduate,466.9,69.3,2,170036
+Rajesh Choudhary,Samyukta Vikas Sangh,61,Doctorate,918.6,300.2,1,167042
+Kavya Pillai,Janata Pragati Dal,71,Diploma Holder,935.5,172.8,0,145850
+Devika Gupta,Samyukta Vikas Sangh,52,12th Pass,368.7,4.2,2,341533
+Neha Rao,Janata Pragati Dal,37,Graduate,55.6,20.4,0,332345
+Anjali Agarwal,Independent,28,12th Pass,37.7,3.3,0,256405
+Ramesh Agarwal,Rashtriya Ekta Front,61,Doctorate,123.4,14.2,0,254123
+Lakshmi Rao,Bharat Nirman Party,36,12th Pass,347.6,47.1,0,170104
+Aarav Pillai,Loktantrik Morcha,32,Post Graduate,244.2,64.2,0,127400
+Rohan Iyer,Independent,61,Post Graduate,82.9,17.4,0,121607
+Aarav Chauhan,Samyukta Vikas Sangh,58,12th Pass,611.2,239.8,0,94321
+Karthik Pillai,Bharat Nirman Party,31,Law Graduate,328.7,16.4,0,404592
+Shalini Chauhan,Janata Pragati Dal,56,Doctorate,335.3,25.1,0,351896
+Devika Choudhary,Independent,45,12th Pass,696.2,22.0,0,258416
+Karthik Choudhary,Loktantrik Morcha,53,Diploma Holder,460.3,6.7,0,236025
+Sunita Pillai,Loktantrik Morcha,51,Doctorate,903.0,11.7,0,328867
+Anjali Pillai,Independent,51,Doctorate,729.7,167.5,0,237819
+Suresh Joshi,Rashtriya Ekta Front,68,12th Pass,89.8,22.9,0,237643
+Aarav Nair,Samyukta Vikas Sangh,66,Law Graduate,746.6,10.4,0,184439
+Kavya Choudhary,Bharat Nirman Party,44,Graduate,887.9,312.8,1,272726
+Lakshmi Choudhary,Janata Pragati Dal,48,Post Graduate,210.0,60.2,0,214633
+Ishaan Sharma,Samyukta Vikas Sangh,57,Diploma Holder,948.6,378.0,0,155889
+Rajesh Nair,Independent,70,Law Graduate,299.0,37.8,1,148776
+Sanjay Nair,Bharat Nirman Party,45,Post Graduate,582.5,167.2,0,293113
+Divya Joshi,Rashtriya Ekta Front,60,Doctorate,253.5,92.1,0,149107
+Divya Desai,Independent,45,12th Pass,23.3,7.2,0,146627
+Sneha Patel,Loktantrik Morcha,56,Diploma Holder,676.3,151.7,0,145524
+Priya Choudhary,Rashtriya Ekta Front,59,12th Pass,722.9,249.0,0,401103
+Sneha Menon,Samyukta Vikas Sangh,28,Law Graduate,690.3,188.2,0,363567
+Rohan Desai,Independent,66,12th Pass,377.8,90.1,0,327957
+Sneha Rao,Janata Pragati Dal,35,Post Graduate,424.3,77.0,2,297069
+Sanjay Singh,Bharat Nirman Party,47,Doctorate,945.5,245.8,0,344597
+Neha Mehta,Janata Pragati Dal,43,12th Pass,244.0,55.4,0,333952
+Ramesh Bhatt,Independent,32,Diploma Holder,732.2,37.6,0,327268
+Sanjay Patel,Loktantrik Morcha,44,Diploma Holder,831.4,140.7,0,244443
+Meera Reddy,Rashtriya Ekta Front,33,Doctorate,109.9,37.3,0,238109
+Ajay Verma,Independent,57,Diploma Holder,136.1,50.2,0,232048
+Geeta Menon,Bharat Nirman Party,54,Graduate,437.8,48.7,1,186941
+Sunita Patel,Loktantrik Morcha,72,Doctorate,336.4,20.9,2,184235
+Manoj Iyer,Bharat Nirman Party,66,Law Graduate,179.2,52.3,0,264084
+Neha Pillai,Loktantrik Morcha,38,Post Graduate,350.4,93.9,0,228266
+Sunita Verma,Rashtriya Ekta Front,42,12th Pass,768.7,123.4,0,178816
+Rajesh Joshi,Independent,68,Law Graduate,538.0,147.3,1,169800
+Aditi Desai,Bharat Nirman Party,50,Doctorate,402.3,139.0,0,304638
+Lakshmi Saxena,Independent,58,Graduate,749.7,242.2,0,271424
+Arjun Joshi,Rashtriya Ekta Front,70,Doctorate,219.2,11.6,2,175063
+Divya Reddy,Janata Pragati Dal,31,Doctorate,697.2,223.3,0,144915
+Vikram Bhatt,Samyukta Vikas Sangh,41,Doctorate,859.3,56.6,0,165155
+Gopal Kulkarni,Loktantrik Morcha,46,Doctorate,667.8,195.1,1,161577
+Manoj Bhatt,Independent,37,Graduate,295.9,114.7,0,155062
+Sanjay Verma,Bharat Nirman Party,48,12th Pass,66.6,12.7,2,112500
+Lakshmi Agarwal,Bharat Nirman Party,33,12th Pass,164.7,49.7,0,193278
+Manoj Mehta,Rashtriya Ekta Front,30,Graduate,387.6,92.9,0,153121
+Aditi Pillai,Independent,55,12th Pass,283.4,76.9,0,151648
+Ishaan Joshi,Loktantrik Morcha,56,Law Graduate,414.3,100.6,0,133816
+Gopal Pillai,Independent,33,Doctorate,805.4,78.4,0,243117
+Rajesh Sharma,Bharat Nirman Party,48,Graduate,765.2,189.2,1,228788
+Gopal Iyer,Loktantrik Morcha,48,Diploma Holder,419.2,67.8,0,225920
+Ajay Pillai,Samyukta Vikas Sangh,32,Doctorate,821.4,13.9,0,183028
+Ramesh Singh,Bharat Nirman Party,55,Doctorate,845.9,140.0,1,267298
+Priya Bhatt,Samyukta Vikas Sangh,32,12th Pass,793.5,29.6,0,219069
+Suresh Reddy,Janata Pragati Dal,72,12th Pass,813.1,211.7,1,190888
+Rajesh Desai,Independent,34,Post Graduate,416.9,110.9,0,188418
+Kavya Nair,Samyukta Vikas Sangh,70,Doctorate,228.5,9.9,1,300728
+Devika Reddy,Bharat Nirman Party,45,Diploma Holder,230.3,39.5,0,281181
+Neha Joshi,Independent,29,Graduate,274.1,83.6,2,241069
+Sunita Agarwal,Janata Pragati Dal,67,Law Graduate,617.7,6.5,2,196175
+Anjali Gupta,Independent,51,12th Pass,932.3,137.0,2,259424
+Ishaan Singh,Samyukta Vikas Sangh,69,Law Graduate,575.3,4.9,1,226139
+Divya Pillai,Loktantrik Morcha,31,Doctorate,276.6,107.1,2,171213
+Ajay Saxena,Janata Pragati Dal,41,12th Pass,791.7,175.5,0,154713
+Karthik Kulkarni,Loktantrik Morcha,69,12th Pass,76.6,14.7,0,423006
+Arjun Saxena,Rashtriya Ekta Front,48,12th Pass,182.0,3.8,0,392541
+Ramesh Iyer,Independent,58,Doctorate,743.6,152.7,0,242411
+Pooja Gupta,Janata Pragati Dal,67,12th Pass,696.3,253.1,0,227838
+Pooja Choudhary,Samyukta Vikas Sangh,45,Graduate,259.0,85.4,0,209491
+Sunita Nair,Bharat Nirman Party,68,12th Pass,860.2,222.4,0,167285
+Anjali Verma,Independent,65,Post Graduate,701.1,25.3,0,142017
+Ramesh Desai,Janata Pragati Dal,39,Graduate,142.9,30.8,3,141774
+Aarav Agarwal,Rashtriya Ekta Front,63,Post Graduate,871.2,77.1,0,293455
+Neha Kulkarni,Loktantrik Morcha,72,Post Graduate,623.8,29.1,0,266075
+Vihaan Mehta,Independent,59,12th Pass,110.4,39.2,0,237833
+Devika Joshi,Janata Pragati Dal,65,Doctorate,784.8,295.2,0,217959
